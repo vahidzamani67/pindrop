@@ -1,0 +1,6 @@
+{
+  "name": "Pin Drop",
+  "description": "Precision minimalist arcade game with Aqua Splash design, 100+ progressive levels, custom Canvas engine, audio synthesis, and haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
